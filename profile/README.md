@@ -1,3 +1,5 @@
+![Primex GitHub banner](./primex-github-banner.png)
+
 # Primex
 
 **AI models and specialized services, in one platform.**
